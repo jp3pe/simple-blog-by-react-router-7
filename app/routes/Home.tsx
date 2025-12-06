@@ -1,4 +1,4 @@
-import type { Route } from "./+types/home";
+import type { Route } from "./+types/Home";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -13,5 +13,5 @@ export default function Home() {
       <h2>홈 페이지</h2>
       <p>환영합니다! 이곳은 블로그의 메인 화면입니다.</p>
     </div>
-  )
+  );
 }

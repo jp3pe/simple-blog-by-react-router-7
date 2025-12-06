@@ -1,5 +1,6 @@
 import {
   isRouteErrorResponse,
+  Link,
   Links,
   Meta,
   Outlet,
@@ -33,9 +34,27 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
-        {children}
-        <ScrollRestoration />
-        <Scripts />
+        <div style={{ padding: "20px" }}>
+          <nav
+            style={{
+              marginBottom: "20px",
+              borderBottom: "1px solid #ccc",
+              paddingBottom: "10px",
+            }}
+          >
+            <h1>My Blog</h1>
+            <Link to="/" style={{ marginRight: "10px" }}>
+              Home
+            </Link>
+            <Link to="about">About</Link>
+          </nav>
+          {children}
+          <ScrollRestoration />
+          <Scripts />
+          <footer
+            style={{ marginTop: "50px", color: "gray", fontSize: "0.8rem" }}
+          ></footer>
+        </div>
       </body>
     </html>
   );
